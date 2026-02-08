@@ -17,5 +17,9 @@ public class Text_action {
     }
 }
 
+<<<<<<< HEAD
 
 feature login
+=======
+admin dev
+>>>>>>> admin_dev
